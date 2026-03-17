@@ -1,0 +1,17 @@
+# 状态文件
+*_state.json
+*.log
+
+# 环境变量
+.env
+.env.local
+*.env
+
+# 临时文件
+*.tmp
+*.pyc
+__pycache__/
+
+# 备份
+backup/
+*_backup*/
