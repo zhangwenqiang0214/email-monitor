@@ -51,7 +51,7 @@ clawhub install email-monitor
 
 ```bash
 # 克隆仓库
-git clone https://github.com/your-username/email-monitor.git
+git clone https://github.com/zhangwenqiang0214/email-monitor.git
 cd email-monitor
 
 # 复制到 OpenClaw 技能目录
